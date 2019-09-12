@@ -14,4 +14,7 @@
 ![4](https://chuntung.com/content/images/2019/06/4.png?0612)
 
 - Alternatively, run with configuration file.
-![5](https://chuntung.com/content/images/2019/06/5.png)
+![5](https://chuntung.com/content/images/2019/06/5.gif)
+
+- Additional feature, copy as Executable SQL
+![6](https://chuntung.com/content/images/2019/06/6.gif)
